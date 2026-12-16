@@ -34,5 +34,3 @@ I write **The New Credit**, a LinkedIn newsletter explaining finance for non-exp
 
 
 
-
-
