@@ -21,5 +21,4 @@ Python · SQL · Java · C++ · AWS · SAP HANA · Qlik · Power BI · Git · Ji
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Akshitha%20Indoori-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akshitha-indoori)
 [![The New Credit](https://img.shields.io/badge/Newsletter-The%20New%20Credit-1F6FEB)](https://www.linkedin.com/newsletters/the-new-credit-7460873443413241856/)
 
-I write **The New Credit**, a LinkedIn newsletter explaining finance for non-experts
-.
+I write **The New Credit**, a LinkedIn newsletter explaining finance for non-experts.
